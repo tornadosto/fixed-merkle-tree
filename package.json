@@ -2,7 +2,7 @@
   "name": "@tornado/fixed-merkle-tree",
   "version": "0.6.1",
   "description": "Fixed depth merkle tree implementation with sequential inserts",
-  "repository": "https://github.com/tornado-dao/fixed-merkle-tree.git",
+  "repository": "https://github.com/tornadosto/fixed-merkle-tree.git",
   "main": "src/merkleTree.js",
   "scripts": {
     "test": "mocha",
@@ -19,8 +19,8 @@
     "src/*"
   ],
   "dependencies": {
-    "@tornado/circomlib": "git+https://github.com/tornado-dao/circomlib.git#45ec8673b102a78135dda981aa550e7a8579b80f",
-    "@tornado/snarkjs": "git+https://github.com/tornado-dao/snarkjs.git#7af5831fe569708970a91ae47cca9abaf6869881"
+    "@tornado/circomlib": "git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a",
+    "@tornado/snarkjs": "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd"
   },
   "devDependencies": {
     "babel-eslint": "^10.1.0",
