@@ -12,7 +12,9 @@
     "sourceMap": false,
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
-    "declaration": true
+    "declaration": true,
+    "skipLibCheck": true,
+    "types": []
   },
   "include": [
     "src"
